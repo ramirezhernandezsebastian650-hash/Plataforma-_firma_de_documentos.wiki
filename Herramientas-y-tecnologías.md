@@ -1,6 +1,6 @@
-## Frontend
+# Frontend
 
-### React + TypeScript
+# React + TypeScript
 
 Se propone utilizar **React** para desarrollar la interfaz web.
 
@@ -13,9 +13,9 @@ Ventajas:
 
 Se recomienda utilizar **TypeScript** para mejorar la seguridad y organización del código.
 
-## Backend / API
+# Backend / API
 
-### Node.js + NestJS
+# Node.js + NestJS
 
 Se propone utilizar **Node.js** junto con **NestJS** para desarrollar el backend.
 
@@ -27,9 +27,9 @@ Ventajas:
 - Es adecuado para manejar autenticación, usuarios, documentos y firmas.
 - Permite posteriormente incorporar otros servicios.
 
-## Base de datos
+# Base de datos
 
-### PostgreSQL
+# PostgreSQL
 
 PostgreSQL sería una buena opción para almacenar:
 
@@ -42,7 +42,7 @@ PostgreSQL sería una buena opción para almacenar:
 
 Es una base de datos relacional robusta y adecuada para las relaciones existentes entre estas entidades.
 
-## Almacenamiento de archivos
+# Almacenamiento de archivos
 
 Los documentos PDF y las imágenes de las firmas deberían almacenarse en un servicio de almacenamiento de objetos, en lugar de guardar directamente los archivos dentro de PostgreSQL.
 
@@ -52,7 +52,7 @@ Por ejemplo:
 - Google Cloud Storage.
 - Azure Blob Storage.
 
-## Cloud
+# Cloud
 
 Una alternativa para el proyecto sería utilizar **AWS**, con una arquitectura como:
 
@@ -81,7 +81,7 @@ POST /api/auth/login
 GET  /api/users/me
 ```
 
-### Documentos
+# Documentos
 
 ```text
 POST   /api/documents
@@ -90,7 +90,7 @@ GET    /api/documents/:id
 DELETE /api/documents/:id
 ```
 
-### Firmas
+# Firmas
 
 ```text
 POST /api/signatures
@@ -98,7 +98,7 @@ GET  /api/signatures
 POST /api/documents/:id/sign
 ```
 
-### Envíos
+# Envíos
 
 ```text
 POST /api/documents/:id/send
@@ -106,7 +106,7 @@ GET  /api/documents/pending
 POST /api/documents/:id/accept
 ```
 
-### Auditoría
+# Auditoría
 
 ```text
 GET /api/documents/:id/audit
