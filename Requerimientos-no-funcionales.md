@@ -1,16 +1,12 @@
 | ID | Atributo | Requerimiento No Funcional | Prioridad |
 | :--- | :--- | :--- | :--- |
-| **RNF01** | Seguridad | La comunicación entre cliente web y API debe cifrarse mediante HTTPS (TLS 1.2+). | Alta |
-| **RNF02** | Seguridad | Las contraseñas de usuarios deben almacenarse cifradas mediante hashing seguro (bcrypt). | Alta |
-| **RNF03** | Seguridad | Implementar control de acceso (RBAC) para limitar la vista a los documentos propios o asignados. | Alta |
-| **RNF04** | Seguridad | La API debe autenticar y autorizar cada petición HTTP mediante tokens JWT. | Alta |
-| **RNF05** | Disponibilidad | Despliegue en infraestructura Cloud garantizando un uptime mínimo del 99%. | Alta |
-| **RNF06** | Rendimiento | Respuestas de la API en menos de 200 ms y renderizado de PDF en menos de 2 segundos. | Alta |
-| **RNF07** | Escalabilidad | Arquitectura backend stateless para permitir escalado horizontal según la carga. | Media |
-| **RNF08** | Compatibilidad | Interfaz web 100% funcional y responsive en Chrome, Firefox, Safari y Edge. | Media |
-| **RNF09** | Integridad | Verificación de integridad del PDF firmado mediante hash criptográfico SHA-256. | Alta |
-| **RNF10** | Auditoría | Registrar fecha/hora (UTC), dirección IP e ID de usuario para cada acción sobre un documento. | Alta |
-| **RNF11** | Mantenibilidad | Backend organizado bajo una arquitectura modular y en capas. | Media |
-| **RNF12** | Rendimiento PDF | Incrustación de firma y procesamiento de archivos de hasta 20 MB en menos de 5 segundos. | Alta |
-| **RNF13** | Respaldo | Respaldos automáticos diarios de la base de datos con retención de 30 días. | Media |
-| **RNF14** | Legitimidad / Legal | Estampado de firma en el archivo PDF generado con resolución mínima de 300 DPI. | Media |
+| **RNF01** | Seguridad | La comunicación entre el navegador y la API debe estar cifrada mediante HTTPS (TLS 1.2 o superior). | Alta |
+| **RNF02** | Seguridad | Las contraseñas de los usuarios deben guardarse cifradas utilizando un algoritmo de hashing seguro (bcrypt). | Alta |
+| **RNF03** | Seguridad | El acceso a la plataforma debe estar protegido mediante tokens JWT para validar cada petición a la API. | Alta |
+| **RNF04** | Seguridad | Las carpetas de almacenamiento de documentos (S3/Cloud) no deben ser públicas; solo accesibles vía URLs firmadas. | Alta |
+| **RNF05** | Disponibilidad | La aplicación web debe estar desplegable en la nube garantizando un uptime mínimo del 99%. | Alta |
+| **RNF06** | Rendimiento | Las respuestas HTTP de la API deben tardar menos de 200 ms en condiciones normales de operación. | Alta |
+| **RNF07** | Rendimiento | El tiempo de renderizado y visualización de un documento PDF en el navegador no debe superar los 2 segundos. | Alta |
+| **RNF08** | Escalabilidad | El backend debe ser apátrida (stateless) para permitir escalado horizontal automático según la carga de tráfico. | Media |
+| **RNF09** | Compatibilidad | La interfaz web debe ser plenamente funcional y adaptable (responsive) en Chrome, Firefox, Safari y Edge. | Media |
+| **RNF10** | Mantenibilidad | El código fuente del backend debe estar estructurado en capas (Controllers, Services, Repositories) para facilitar su mantenimiento. | Media |
