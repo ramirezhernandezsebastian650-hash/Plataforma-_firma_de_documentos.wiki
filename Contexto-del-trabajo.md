@@ -44,7 +44,7 @@ Está diseñada para organizaciones que necesitan formalizar documentos con firm
 * **Gestión de archivos:** Carga y administración de documentos PDF.
 * **Flujo de trabajo:** Invitación y seguimiento de firmantes.
 * **Mecanismos de firma:** 
-  * Firma manuscrita mediante canvas HTML5.
+  * Firma manuscrita mediante mouse.
   * Firma mediante carga de imagen (PNG/JPG).
 * **Edición e integración:** Ubicación precisa de la firma sobre el documento (posición y página).
 * **Seguridad y procesamiento:** Generación del PDF final firmado con verificación de integridad (hash).
