@@ -1,7 +1,7 @@
 
 
 ## 1.1 Problemática
-La firma manuscrita sobre papel sigue siendo, en muchas pequeñas y medianas empresas (PyMEs), independientes y equipos de recursos humanos, el mecanismo predeterminado para formalizar acuerdos: contratos de arrendamiento, acuerdos de confidencialidad (NDA), formularios internos, cotizaciones o actas. Este proceso implica imprimir, firmar físicamente, escanear y reenviar por correo, lo que genera varios problemas concretos:
+La firma manuscrita sobre papel sigue siendo el mecanismo predeterminado para formalizar acuerdos: contratos de arrendamiento, acuerdos de confidencialidad (NDA), formularios internos, cotizaciones o actas. Este proceso implica imprimir, firmar físicamente, escanear y reenviar por correo, lo que genera varios problemas concretos:
 
 * **Demoras en el cierre de acuerdos** cuando las partes no están en el mismo lugar.
 * **Pérdida o extravío de documentos físicos**, y dificultad para consultar su historial.
